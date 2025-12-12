@@ -1,0 +1,253 @@
+{
+  "date": "2025-12-12",
+  "results": [
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 1216.5078487446624,
+      "sharpe": 2.8285069483534464,
+      "max_drawdown": 0.0,
+      "last_signal": -1,
+      "ticker": "AAPL"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -74.5418033990125,
+      "sharpe": -0.7830184806656725,
+      "max_drawdown": -74.6572733240504,
+      "last_signal": 1,
+      "ticker": "AAPL"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -892.4596796420074,
+      "sharpe": -1.4893870047979205,
+      "max_drawdown": -892.4596796420074,
+      "last_signal": 1,
+      "ticker": "AAPL"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 1326.5259309102553,
+      "sharpe": 2.6781727931816457,
+      "max_drawdown": 0.0,
+      "last_signal": 0,
+      "ticker": "MSFT"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -71.16914485647807,
+      "sharpe": -0.8339453865803588,
+      "max_drawdown": -74.0534991978149,
+      "last_signal": 1,
+      "ticker": "MSFT"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -921.6315572986023,
+      "sharpe": -1.3745551985111608,
+      "max_drawdown": -905.7555682744801,
+      "last_signal": 0,
+      "ticker": "MSFT"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 215.76268795124378,
+      "sharpe": 3.098150154587654,
+      "max_drawdown": 0.0,
+      "last_signal": -1,
+      "ticker": "AMZN"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -11.294617833639814,
+      "sharpe": -0.7086960058351037,
+      "max_drawdown": -13.473905161310746,
+      "last_signal": 1,
+      "ticker": "AMZN"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -124.18941097264485,
+      "sharpe": -1.3983391683905202,
+      "max_drawdown": -124.07378836020668,
+      "last_signal": 0,
+      "ticker": "AMZN"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 965.6748332772686,
+      "sharpe": 2.380020539813006,
+      "max_drawdown": 0.0,
+      "last_signal": 1,
+      "ticker": "GOOGL"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -36.83038737277671,
+      "sharpe": -0.5454191164348249,
+      "max_drawdown": -43.63484872426258,
+      "last_signal": -1,
+      "ticker": "GOOGL"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -654.1809973855582,
+      "sharpe": -1.2346476236231692,
+      "max_drawdown": -499.8683117352095,
+      "last_signal": 0,
+      "ticker": "GOOGL"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 1089.0884259189768,
+      "sharpe": 3.036061761714883,
+      "max_drawdown": 0.0,
+      "last_signal": 1,
+      "ticker": "META"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -19.862376457858772,
+      "sharpe": -0.36542080729788745,
+      "max_drawdown": -34.35450094065149,
+      "last_signal": 1,
+      "ticker": "META"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -476.19419901577464,
+      "sharpe": -1.3179934056387195,
+      "max_drawdown": -404.4119155980309,
+      "last_signal": 0,
+      "ticker": "META"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 603.7072580992186,
+      "sharpe": 2.9772448430256695,
+      "max_drawdown": 0.0,
+      "last_signal": 0,
+      "ticker": "JPM"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -18.45504551888137,
+      "sharpe": -0.4679450827971535,
+      "max_drawdown": -21.624910441600328,
+      "last_signal": 1,
+      "ticker": "JPM"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -260.9020511058484,
+      "sharpe": -1.223760684728546,
+      "max_drawdown": -239.33432810352957,
+      "last_signal": 0,
+      "ticker": "JPM"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 793.9164784324469,
+      "sharpe": 2.9195669649186486,
+      "max_drawdown": 0.0,
+      "last_signal": 1,
+      "ticker": "XOM"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": 1.0949285401042417,
+      "sharpe": 0.019145716335733417,
+      "max_drawdown": -18.36831864678731,
+      "last_signal": -1,
+      "ticker": "XOM"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -360.40423713712676,
+      "sharpe": -1.2634199717369015,
+      "max_drawdown": -360.40423713712676,
+      "last_signal": -1,
+      "ticker": "XOM"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 1490.979677715578,
+      "sharpe": 2.9075312517433787,
+      "max_drawdown": 0.0,
+      "last_signal": -1,
+      "ticker": "JNJ"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -22.832862369613622,
+      "sharpe": -0.25925780339177346,
+      "max_drawdown": -32.31850990597995,
+      "last_signal": 1,
+      "ticker": "JNJ"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -700.1436000459813,
+      "sharpe": -1.279754785903853,
+      "max_drawdown": -700.1436000459813,
+      "last_signal": 1,
+      "ticker": "JNJ"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 3518.479315747981,
+      "sharpe": 2.75233680116608,
+      "max_drawdown": 0.0,
+      "last_signal": 1,
+      "ticker": "PG"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -149.26999090363796,
+      "sharpe": -0.4772328130605069,
+      "max_drawdown": -162.5424982252834,
+      "last_signal": 1,
+      "ticker": "PG"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -2360.0024627247376,
+      "sharpe": -1.4250988627026617,
+      "max_drawdown": -2292.8097817693524,
+      "last_signal": 0,
+      "ticker": "PG"
+    },
+    {
+      "strategy": "mean_reversion",
+      "total_profit": 602.623969429837,
+      "sharpe": 2.70185349384277,
+      "max_drawdown": 0.0,
+      "last_signal": 1,
+      "ticker": "NVDA"
+    },
+    {
+      "strategy": "sma_crossover",
+      "total_profit": -23.635710676862928,
+      "sharpe": -0.47652225263670306,
+      "max_drawdown": -36.025784519858135,
+      "last_signal": 1,
+      "ticker": "NVDA"
+    },
+    {
+      "strategy": "breakout",
+      "total_profit": -393.8326767952651,
+      "sharpe": -1.395815455484281,
+      "max_drawdown": -393.8326767952651,
+      "last_signal": -1,
+      "ticker": "NVDA"
+    }
+  ],
+  "best_overall": {
+    "strategy": "mean_reversion",
+    "total_profit": 3518.479315747981,
+    "sharpe": 2.75233680116608,
+    "max_drawdown": 0.0,
+    "last_signal": 1,
+    "ticker": "PG"
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+.env
+venv/
+data5500_venv/
